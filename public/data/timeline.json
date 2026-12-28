@@ -1,709 +1,7 @@
 {
-  "generatedAt": "2026-12-27T17:08:33.906Z",
+  "generatedAt": "2026-12-28T12:34:25.945Z",
   "vatRate": 0.255,
   "observations": [
-    {
-      "start": "2026-11-12T17:00:00.000Z",
-      "end": "2026-11-12T17:15:00.000Z",
-      "priceEurMWh": 28,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T17:15:00.000Z",
-      "end": "2026-11-12T17:30:00.000Z",
-      "priceEurMWh": 26.9721,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T17:30:00.000Z",
-      "end": "2026-11-12T17:45:00.000Z",
-      "priceEurMWh": 24.996,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T17:45:00.000Z",
-      "end": "2026-11-12T18:00:00.000Z",
-      "priceEurMWh": 20.0717,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T18:00:00.000Z",
-      "end": "2026-11-12T18:15:00.000Z",
-      "priceEurMWh": 27.992,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T18:15:00.000Z",
-      "end": "2026-11-12T18:30:00.000Z",
-      "priceEurMWh": 23.5299,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T18:30:00.000Z",
-      "end": "2026-11-12T18:45:00.000Z",
-      "priceEurMWh": 17.7928,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T18:45:00.000Z",
-      "end": "2026-11-12T19:00:00.000Z",
-      "priceEurMWh": 13.4821,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T19:00:00.000Z",
-      "end": "2026-11-12T19:15:00.000Z",
-      "priceEurMWh": 23.6733,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T19:15:00.000Z",
-      "end": "2026-11-12T19:30:00.000Z",
-      "priceEurMWh": 24.988,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T19:30:00.000Z",
-      "end": "2026-11-12T19:45:00.000Z",
-      "priceEurMWh": 17.4502,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T19:45:00.000Z",
-      "end": "2026-11-12T20:00:00.000Z",
-      "priceEurMWh": 10.5418,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T20:00:00.000Z",
-      "end": "2026-11-12T20:15:00.000Z",
-      "priceEurMWh": 25.1076,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T20:15:00.000Z",
-      "end": "2026-11-12T20:30:00.000Z",
-      "priceEurMWh": 24.4861,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T20:30:00.000Z",
-      "end": "2026-11-12T20:45:00.000Z",
-      "priceEurMWh": 14.4382,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T20:45:00.000Z",
-      "end": "2026-11-12T21:00:00.000Z",
-      "priceEurMWh": 10.1833,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T21:00:00.000Z",
-      "end": "2026-11-12T21:15:00.000Z",
-      "priceEurMWh": 26.8127,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T21:15:00.000Z",
-      "end": "2026-11-12T21:30:00.000Z",
-      "priceEurMWh": 19.992,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T21:30:00.000Z",
-      "end": "2026-11-12T21:45:00.000Z",
-      "priceEurMWh": 11.4024,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T21:45:00.000Z",
-      "end": "2026-11-12T22:00:00.000Z",
-      "priceEurMWh": 9.992,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T22:00:00.000Z",
-      "end": "2026-11-12T22:15:00.000Z",
-      "priceEurMWh": 20.988,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T22:15:00.000Z",
-      "end": "2026-11-12T22:30:00.000Z",
-      "priceEurMWh": 16.2311,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T22:30:00.000Z",
-      "end": "2026-11-12T22:45:00.000Z",
-      "priceEurMWh": 13.9203,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T22:45:00.000Z",
-      "end": "2026-11-12T23:00:00.000Z",
-      "priceEurMWh": 10,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-13T11:38:57.234Z"
-    },
-    {
-      "start": "2026-11-12T23:00:00.000Z",
-      "end": "2026-11-12T23:15:00.000Z",
-      "priceEurMWh": 16.3586,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-12T23:15:00.000Z",
-      "end": "2026-11-12T23:30:00.000Z",
-      "priceEurMWh": 16.0717,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-12T23:30:00.000Z",
-      "end": "2026-11-12T23:45:00.000Z",
-      "priceEurMWh": 12.3267,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-12T23:45:00.000Z",
-      "end": "2026-11-13T00:00:00.000Z",
-      "priceEurMWh": 10,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T00:00:00.000Z",
-      "end": "2026-11-13T00:15:00.000Z",
-      "priceEurMWh": 14.1833,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T00:15:00.000Z",
-      "end": "2026-11-13T00:30:00.000Z",
-      "priceEurMWh": 13.2988,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T00:30:00.000Z",
-      "end": "2026-11-13T00:45:00.000Z",
-      "priceEurMWh": 10.6375,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T00:45:00.000Z",
-      "end": "2026-11-13T01:00:00.000Z",
-      "priceEurMWh": 10,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T01:00:00.000Z",
-      "end": "2026-11-13T01:15:00.000Z",
-      "priceEurMWh": 10.4303,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T01:15:00.000Z",
-      "end": "2026-11-13T01:30:00.000Z",
-      "priceEurMWh": 12.3108,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T01:30:00.000Z",
-      "end": "2026-11-13T01:45:00.000Z",
-      "priceEurMWh": 14.0637,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T01:45:00.000Z",
-      "end": "2026-11-13T02:00:00.000Z",
-      "priceEurMWh": 12.4303,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T02:00:00.000Z",
-      "end": "2026-11-13T02:15:00.000Z",
-      "priceEurMWh": 12.0398,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T02:15:00.000Z",
-      "end": "2026-11-13T02:30:00.000Z",
-      "priceEurMWh": 12.9721,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T02:30:00.000Z",
-      "end": "2026-11-13T02:45:00.000Z",
-      "priceEurMWh": 13.6892,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T02:45:00.000Z",
-      "end": "2026-11-13T03:00:00.000Z",
-      "priceEurMWh": 13.2669,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T03:00:00.000Z",
-      "end": "2026-11-13T03:15:00.000Z",
-      "priceEurMWh": 13.0199,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T03:15:00.000Z",
-      "end": "2026-11-13T03:30:00.000Z",
-      "priceEurMWh": 15.0518,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T03:30:00.000Z",
-      "end": "2026-11-13T03:45:00.000Z",
-      "priceEurMWh": 13.992,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T03:45:00.000Z",
-      "end": "2026-11-13T04:00:00.000Z",
-      "priceEurMWh": 14.7968,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T04:00:00.000Z",
-      "end": "2026-11-13T04:15:00.000Z",
-      "priceEurMWh": 10,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T04:15:00.000Z",
-      "end": "2026-11-13T04:30:00.000Z",
-      "priceEurMWh": 15.2829,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T04:30:00.000Z",
-      "end": "2026-11-13T04:45:00.000Z",
-      "priceEurMWh": 19.498,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T04:45:00.000Z",
-      "end": "2026-11-13T05:00:00.000Z",
-      "priceEurMWh": 20.6932,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T05:00:00.000Z",
-      "end": "2026-11-13T05:15:00.000Z",
-      "priceEurMWh": 10.8606,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T05:15:00.000Z",
-      "end": "2026-11-13T05:30:00.000Z",
-      "priceEurMWh": 14.3825,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T05:30:00.000Z",
-      "end": "2026-11-13T05:45:00.000Z",
-      "priceEurMWh": 20.4861,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T05:45:00.000Z",
-      "end": "2026-11-13T06:00:00.000Z",
-      "priceEurMWh": 23.4104,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T06:00:00.000Z",
-      "end": "2026-11-13T06:15:00.000Z",
-      "priceEurMWh": 16.0239,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T06:15:00.000Z",
-      "end": "2026-11-13T06:30:00.000Z",
-      "priceEurMWh": 17.9681,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T06:30:00.000Z",
-      "end": "2026-11-13T06:45:00.000Z",
-      "priceEurMWh": 19.7769,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T06:45:00.000Z",
-      "end": "2026-11-13T07:00:00.000Z",
-      "priceEurMWh": 19.4422,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T07:00:00.000Z",
-      "end": "2026-11-13T07:15:00.000Z",
-      "priceEurMWh": 16.0797,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T07:15:00.000Z",
-      "end": "2026-11-13T07:30:00.000Z",
-      "priceEurMWh": 17.1713,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T07:30:00.000Z",
-      "end": "2026-11-13T07:45:00.000Z",
-      "priceEurMWh": 19.498,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T07:45:00.000Z",
-      "end": "2026-11-13T08:00:00.000Z",
-      "priceEurMWh": 21.1633,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T08:00:00.000Z",
-      "end": "2026-11-13T08:15:00.000Z",
-      "priceEurMWh": 17.8406,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T08:15:00.000Z",
-      "end": "2026-11-13T08:30:00.000Z",
-      "priceEurMWh": 19.49,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T08:30:00.000Z",
-      "end": "2026-11-13T08:45:00.000Z",
-      "priceEurMWh": 19.8327,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T08:45:00.000Z",
-      "end": "2026-11-13T09:00:00.000Z",
-      "priceEurMWh": 20.6295,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T09:00:00.000Z",
-      "end": "2026-11-13T09:15:00.000Z",
-      "priceEurMWh": 22.4382,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T09:15:00.000Z",
-      "end": "2026-11-13T09:30:00.000Z",
-      "priceEurMWh": 20.988,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T09:30:00.000Z",
-      "end": "2026-11-13T09:45:00.000Z",
-      "priceEurMWh": 22.0478,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T09:45:00.000Z",
-      "end": "2026-11-13T10:00:00.000Z",
-      "priceEurMWh": 22.5179,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T10:00:00.000Z",
-      "end": "2026-11-13T10:15:00.000Z",
-      "priceEurMWh": 20.8924,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T10:15:00.000Z",
-      "end": "2026-11-13T10:30:00.000Z",
-      "priceEurMWh": 20.996,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T10:30:00.000Z",
-      "end": "2026-11-13T10:45:00.000Z",
-      "priceEurMWh": 24.988,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T10:45:00.000Z",
-      "end": "2026-11-13T11:00:00.000Z",
-      "priceEurMWh": 26.3665,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T11:00:00.000Z",
-      "end": "2026-11-13T11:15:00.000Z",
-      "priceEurMWh": 23.8884,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T11:15:00.000Z",
-      "end": "2026-11-13T11:30:00.000Z",
-      "priceEurMWh": 24.996,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T11:30:00.000Z",
-      "end": "2026-11-13T11:45:00.000Z",
-      "priceEurMWh": 28,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T11:45:00.000Z",
-      "end": "2026-11-13T12:00:00.000Z",
-      "priceEurMWh": 29.5139,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T12:00:00.000Z",
-      "end": "2026-11-13T12:15:00.000Z",
-      "priceEurMWh": 27.8964,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
-    {
-      "start": "2026-11-13T12:15:00.000Z",
-      "end": "2026-11-13T12:30:00.000Z",
-      "priceEurMWh": 28,
-      "type": "official",
-      "resolution": "PT15M",
-      "source": "Nord Pool",
-      "updatedAt": "2026-11-14T11:00:06.300Z"
-    },
     {
       "start": "2026-11-13T12:30:00.000Z",
       "end": "2026-11-13T12:45:00.000Z",
@@ -39105,7 +38403,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-27T23:15:00.000Z",
@@ -39114,7 +38412,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-27T23:30:00.000Z",
@@ -39123,7 +38421,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-27T23:45:00.000Z",
@@ -39132,7 +38430,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T00:00:00.000Z",
@@ -39141,7 +38439,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T00:15:00.000Z",
@@ -39150,7 +38448,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T00:30:00.000Z",
@@ -39159,7 +38457,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T00:45:00.000Z",
@@ -39168,7 +38466,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T01:00:00.000Z",
@@ -39177,7 +38475,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T01:15:00.000Z",
@@ -39186,7 +38484,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T01:30:00.000Z",
@@ -39195,7 +38493,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T01:45:00.000Z",
@@ -39204,7 +38502,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T02:00:00.000Z",
@@ -39213,7 +38511,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T02:15:00.000Z",
@@ -39222,7 +38520,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T02:30:00.000Z",
@@ -39231,7 +38529,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T02:45:00.000Z",
@@ -39240,7 +38538,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T03:00:00.000Z",
@@ -39249,7 +38547,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T03:15:00.000Z",
@@ -39258,7 +38556,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T03:30:00.000Z",
@@ -39267,7 +38565,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T03:45:00.000Z",
@@ -39276,7 +38574,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T04:00:00.000Z",
@@ -39285,7 +38583,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T04:15:00.000Z",
@@ -39294,7 +38592,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T04:30:00.000Z",
@@ -39303,7 +38601,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T04:45:00.000Z",
@@ -39312,7 +38610,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T05:00:00.000Z",
@@ -39321,7 +38619,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T05:15:00.000Z",
@@ -39330,7 +38628,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T05:30:00.000Z",
@@ -39339,7 +38637,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T05:45:00.000Z",
@@ -39348,7 +38646,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T06:00:00.000Z",
@@ -39357,7 +38655,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T06:15:00.000Z",
@@ -39366,7 +38664,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T06:30:00.000Z",
@@ -39375,7 +38673,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T06:45:00.000Z",
@@ -39384,7 +38682,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T07:00:00.000Z",
@@ -39393,7 +38691,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T07:15:00.000Z",
@@ -39402,7 +38700,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T07:30:00.000Z",
@@ -39411,7 +38709,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T07:45:00.000Z",
@@ -39420,7 +38718,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T08:00:00.000Z",
@@ -39429,7 +38727,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T08:15:00.000Z",
@@ -39438,7 +38736,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T08:30:00.000Z",
@@ -39447,7 +38745,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T08:45:00.000Z",
@@ -39456,7 +38754,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T09:00:00.000Z",
@@ -39465,7 +38763,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T09:15:00.000Z",
@@ -39474,7 +38772,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T09:30:00.000Z",
@@ -39483,7 +38781,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T09:45:00.000Z",
@@ -39492,7 +38790,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T10:00:00.000Z",
@@ -39501,7 +38799,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T10:15:00.000Z",
@@ -39510,7 +38808,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T10:30:00.000Z",
@@ -39519,7 +38817,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T10:45:00.000Z",
@@ -39528,7 +38826,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T11:00:00.000Z",
@@ -39537,7 +38835,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T11:15:00.000Z",
@@ -39546,7 +38844,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T11:30:00.000Z",
@@ -39555,7 +38853,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T11:45:00.000Z",
@@ -39564,7 +38862,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T12:00:00.000Z",
@@ -39573,7 +38871,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T12:15:00.000Z",
@@ -39582,7 +38880,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T12:30:00.000Z",
@@ -39591,7 +38889,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T12:45:00.000Z",
@@ -39600,7 +38898,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T13:00:00.000Z",
@@ -39609,7 +38907,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T13:15:00.000Z",
@@ -39618,7 +38916,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T13:30:00.000Z",
@@ -39627,7 +38925,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T13:45:00.000Z",
@@ -39636,7 +38934,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T14:00:00.000Z",
@@ -39645,7 +38943,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T14:15:00.000Z",
@@ -39654,7 +38952,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T14:30:00.000Z",
@@ -39663,7 +38961,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T14:45:00.000Z",
@@ -39672,7 +38970,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T15:00:00.000Z",
@@ -39681,7 +38979,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T15:15:00.000Z",
@@ -39690,7 +38988,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T15:30:00.000Z",
@@ -39699,7 +38997,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T15:45:00.000Z",
@@ -39708,7 +39006,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T16:00:00.000Z",
@@ -39717,7 +39015,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T16:15:00.000Z",
@@ -39726,7 +39024,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T16:30:00.000Z",
@@ -39735,7 +39033,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T16:45:00.000Z",
@@ -39744,7 +39042,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T17:00:00.000Z",
@@ -39753,7 +39051,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T17:15:00.000Z",
@@ -39762,7 +39060,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T17:30:00.000Z",
@@ -39771,7 +39069,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T17:45:00.000Z",
@@ -39780,7 +39078,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T18:00:00.000Z",
@@ -39789,7 +39087,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T18:15:00.000Z",
@@ -39798,7 +39096,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T18:30:00.000Z",
@@ -39807,7 +39105,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T18:45:00.000Z",
@@ -39816,7 +39114,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T19:00:00.000Z",
@@ -39825,7 +39123,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T19:15:00.000Z",
@@ -39834,7 +39132,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T19:30:00.000Z",
@@ -39843,7 +39141,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T19:45:00.000Z",
@@ -39852,7 +39150,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T20:00:00.000Z",
@@ -39861,7 +39159,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T20:15:00.000Z",
@@ -39870,7 +39168,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T20:30:00.000Z",
@@ -39879,7 +39177,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T20:45:00.000Z",
@@ -39888,7 +39186,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T21:00:00.000Z",
@@ -39897,7 +39195,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T21:15:00.000Z",
@@ -39906,7 +39204,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T21:30:00.000Z",
@@ -39915,7 +39213,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T21:45:00.000Z",
@@ -39924,7 +39222,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T22:00:00.000Z",
@@ -39933,7 +39231,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T22:15:00.000Z",
@@ -39942,7 +39240,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T22:30:00.000Z",
@@ -39951,7 +39249,7 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T22:45:00.000Z",
@@ -39960,1312 +39258,2176 @@
       "type": "official",
       "resolution": "PT15M",
       "source": "Nord Pool",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-28T23:00:00.000Z",
+      "end": "2026-12-28T23:15:00.000Z",
+      "priceEurMWh": 10.9323,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-28T23:15:00.000Z",
+      "end": "2026-12-28T23:30:00.000Z",
+      "priceEurMWh": 14.3984,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-28T23:30:00.000Z",
+      "end": "2026-12-28T23:45:00.000Z",
+      "priceEurMWh": 18.3426,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-28T23:45:00.000Z",
       "end": "2026-12-29T00:00:00.000Z",
-      "priceEurMWh": 25.3292,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 17.5777,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T00:00:00.000Z",
+      "end": "2026-12-29T00:15:00.000Z",
+      "priceEurMWh": 14.0876,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T00:15:00.000Z",
+      "end": "2026-12-29T00:30:00.000Z",
+      "priceEurMWh": 15.4183,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T00:30:00.000Z",
+      "end": "2026-12-29T00:45:00.000Z",
+      "priceEurMWh": 15.1076,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T00:45:00.000Z",
       "end": "2026-12-29T01:00:00.000Z",
-      "priceEurMWh": 30.6867,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 15.0996,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T01:00:00.000Z",
+      "end": "2026-12-29T01:15:00.000Z",
+      "priceEurMWh": 13.498,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T01:15:00.000Z",
+      "end": "2026-12-29T01:30:00.000Z",
+      "priceEurMWh": 13.243,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T01:30:00.000Z",
+      "end": "2026-12-29T01:45:00.000Z",
+      "priceEurMWh": 14.8287,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T01:45:00.000Z",
       "end": "2026-12-29T02:00:00.000Z",
-      "priceEurMWh": 30.9298,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 15.2032,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T02:00:00.000Z",
+      "end": "2026-12-29T02:15:00.000Z",
+      "priceEurMWh": 11.8008,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T02:15:00.000Z",
+      "end": "2026-12-29T02:30:00.000Z",
+      "priceEurMWh": 13.498,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T02:30:00.000Z",
+      "end": "2026-12-29T02:45:00.000Z",
+      "priceEurMWh": 16.2629,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T02:45:00.000Z",
       "end": "2026-12-29T03:00:00.000Z",
-      "priceEurMWh": 26.5966,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 17.6414,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T03:00:00.000Z",
+      "end": "2026-12-29T03:15:00.000Z",
+      "priceEurMWh": 12.7092,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T03:15:00.000Z",
+      "end": "2026-12-29T03:30:00.000Z",
+      "priceEurMWh": 15.6733,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T03:30:00.000Z",
+      "end": "2026-12-29T03:45:00.000Z",
+      "priceEurMWh": 16.3187,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T03:45:00.000Z",
       "end": "2026-12-29T04:00:00.000Z",
-      "priceEurMWh": 26.9097,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 18.1036,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T04:00:00.000Z",
+      "end": "2026-12-29T04:15:00.000Z",
+      "priceEurMWh": 15.7291,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T04:15:00.000Z",
+      "end": "2026-12-29T04:30:00.000Z",
+      "priceEurMWh": 16.1195,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T04:30:00.000Z",
+      "end": "2026-12-29T04:45:00.000Z",
+      "priceEurMWh": 18.8207,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T04:45:00.000Z",
       "end": "2026-12-29T05:00:00.000Z",
-      "priceEurMWh": 45.829,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 20.7809,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T05:00:00.000Z",
+      "end": "2026-12-29T05:15:00.000Z",
+      "priceEurMWh": 15.8088,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T05:15:00.000Z",
+      "end": "2026-12-29T05:30:00.000Z",
+      "priceEurMWh": 19.6813,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T05:30:00.000Z",
+      "end": "2026-12-29T05:45:00.000Z",
+      "priceEurMWh": 26.8367,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T05:45:00.000Z",
       "end": "2026-12-29T06:00:00.000Z",
-      "priceEurMWh": 68.8231,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 33.4502,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T06:00:00.000Z",
+      "end": "2026-12-29T06:15:00.000Z",
+      "priceEurMWh": 25.4821,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T06:15:00.000Z",
+      "end": "2026-12-29T06:30:00.000Z",
+      "priceEurMWh": 29.3785,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T06:30:00.000Z",
+      "end": "2026-12-29T06:45:00.000Z",
+      "priceEurMWh": 34.6773,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T06:45:00.000Z",
       "end": "2026-12-29T07:00:00.000Z",
-      "priceEurMWh": 75.3951,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 42.5498,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T07:00:00.000Z",
+      "end": "2026-12-29T07:15:00.000Z",
+      "priceEurMWh": 34.3665,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T07:15:00.000Z",
+      "end": "2026-12-29T07:30:00.000Z",
+      "priceEurMWh": 41.7769,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T07:30:00.000Z",
+      "end": "2026-12-29T07:45:00.000Z",
+      "priceEurMWh": 45.8088,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T07:45:00.000Z",
       "end": "2026-12-29T08:00:00.000Z",
-      "priceEurMWh": 76.365,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 44.2231,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T08:00:00.000Z",
+      "end": "2026-12-29T08:15:00.000Z",
+      "priceEurMWh": 41.8167,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T08:15:00.000Z",
+      "end": "2026-12-29T08:30:00.000Z",
+      "priceEurMWh": 39.0438,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T08:30:00.000Z",
+      "end": "2026-12-29T08:45:00.000Z",
+      "priceEurMWh": 44.3506,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T08:45:00.000Z",
       "end": "2026-12-29T09:00:00.000Z",
-      "priceEurMWh": 64.9505,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 42.2231,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T09:00:00.000Z",
+      "end": "2026-12-29T09:15:00.000Z",
+      "priceEurMWh": 42.5498,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T09:15:00.000Z",
+      "end": "2026-12-29T09:30:00.000Z",
+      "priceEurMWh": 39.49,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T09:30:00.000Z",
+      "end": "2026-12-29T09:45:00.000Z",
+      "priceEurMWh": 41.9203,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T09:45:00.000Z",
       "end": "2026-12-29T10:00:00.000Z",
-      "priceEurMWh": 65.895,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 42.51,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T10:00:00.000Z",
+      "end": "2026-12-29T10:15:00.000Z",
+      "priceEurMWh": 43.1713,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T10:15:00.000Z",
+      "end": "2026-12-29T10:30:00.000Z",
+      "priceEurMWh": 42.0239,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T10:30:00.000Z",
+      "end": "2026-12-29T10:45:00.000Z",
+      "priceEurMWh": 41.6096,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T10:45:00.000Z",
       "end": "2026-12-29T11:00:00.000Z",
-      "priceEurMWh": 59.4958,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 40.0239,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T11:00:00.000Z",
+      "end": "2026-12-29T11:15:00.000Z",
+      "priceEurMWh": 39.9203,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T11:15:00.000Z",
+      "end": "2026-12-29T11:30:00.000Z",
+      "priceEurMWh": 38.9323,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T11:30:00.000Z",
+      "end": "2026-12-29T11:45:00.000Z",
+      "priceEurMWh": 41.1235,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T11:45:00.000Z",
       "end": "2026-12-29T12:00:00.000Z",
-      "priceEurMWh": 59.1175,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 41.4104,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T12:00:00.000Z",
+      "end": "2026-12-29T12:15:00.000Z",
+      "priceEurMWh": 37.4821,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T12:15:00.000Z",
+      "end": "2026-12-29T12:30:00.000Z",
+      "priceEurMWh": 44.2709,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T12:30:00.000Z",
+      "end": "2026-12-29T12:45:00.000Z",
+      "priceEurMWh": 40.0398,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T12:45:00.000Z",
       "end": "2026-12-29T13:00:00.000Z",
-      "priceEurMWh": 58.114,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 40.1992,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T13:00:00.000Z",
+      "end": "2026-12-29T13:15:00.000Z",
+      "priceEurMWh": 40.1195,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T13:15:00.000Z",
+      "end": "2026-12-29T13:30:00.000Z",
+      "priceEurMWh": 41.6813,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T13:30:00.000Z",
+      "end": "2026-12-29T13:45:00.000Z",
+      "priceEurMWh": 47.5777,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T13:45:00.000Z",
       "end": "2026-12-29T14:00:00.000Z",
-      "priceEurMWh": 66.6873,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 50.6375,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T14:00:00.000Z",
+      "end": "2026-12-29T14:15:00.000Z",
+      "priceEurMWh": 50.4861,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T14:15:00.000Z",
+      "end": "2026-12-29T14:30:00.000Z",
+      "priceEurMWh": 54.9562,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T14:30:00.000Z",
+      "end": "2026-12-29T14:45:00.000Z",
+      "priceEurMWh": 55.1076,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T14:45:00.000Z",
       "end": "2026-12-29T15:00:00.000Z",
-      "priceEurMWh": 73.7269,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 65.9602,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T15:00:00.000Z",
+      "end": "2026-12-29T15:15:00.000Z",
+      "priceEurMWh": 63.7689,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T15:15:00.000Z",
+      "end": "2026-12-29T15:30:00.000Z",
+      "priceEurMWh": 55.9203,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T15:30:00.000Z",
+      "end": "2026-12-29T15:45:00.000Z",
+      "priceEurMWh": 56.0239,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T15:45:00.000Z",
       "end": "2026-12-29T16:00:00.000Z",
-      "priceEurMWh": 85.4536,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 54.5976,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T16:00:00.000Z",
+      "end": "2026-12-29T16:15:00.000Z",
+      "priceEurMWh": 61.3386,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T16:15:00.000Z",
+      "end": "2026-12-29T16:30:00.000Z",
+      "priceEurMWh": 55.753,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T16:30:00.000Z",
+      "end": "2026-12-29T16:45:00.000Z",
+      "priceEurMWh": 51.259,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T16:45:00.000Z",
       "end": "2026-12-29T17:00:00.000Z",
-      "priceEurMWh": 89.129,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 55.5378,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T17:00:00.000Z",
+      "end": "2026-12-29T17:15:00.000Z",
+      "priceEurMWh": 56.2231,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T17:15:00.000Z",
+      "end": "2026-12-29T17:30:00.000Z",
+      "priceEurMWh": 59.992,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T17:30:00.000Z",
+      "end": "2026-12-29T17:45:00.000Z",
+      "priceEurMWh": 54.7171,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T17:45:00.000Z",
       "end": "2026-12-29T18:00:00.000Z",
-      "priceEurMWh": 89.8805,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 54.4303,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T18:00:00.000Z",
+      "end": "2026-12-29T18:15:00.000Z",
+      "priceEurMWh": 46.9004,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T18:15:00.000Z",
+      "end": "2026-12-29T18:30:00.000Z",
+      "priceEurMWh": 59.992,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T18:30:00.000Z",
+      "end": "2026-12-29T18:45:00.000Z",
+      "priceEurMWh": 59.3307,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T18:45:00.000Z",
       "end": "2026-12-29T19:00:00.000Z",
-      "priceEurMWh": 85.2194,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 57.5139,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T19:00:00.000Z",
+      "end": "2026-12-29T19:15:00.000Z",
+      "priceEurMWh": 61.3785,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T19:15:00.000Z",
+      "end": "2026-12-29T19:30:00.000Z",
+      "priceEurMWh": 53.8406,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T19:30:00.000Z",
+      "end": "2026-12-29T19:45:00.000Z",
+      "priceEurMWh": 49.4024,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T19:45:00.000Z",
       "end": "2026-12-29T20:00:00.000Z",
-      "priceEurMWh": 77.3948,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 41.3865,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T20:00:00.000Z",
+      "end": "2026-12-29T20:15:00.000Z",
+      "priceEurMWh": 57.5299,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T20:15:00.000Z",
+      "end": "2026-12-29T20:30:00.000Z",
+      "priceEurMWh": 49.9761,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T20:30:00.000Z",
+      "end": "2026-12-29T20:45:00.000Z",
+      "priceEurMWh": 46,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T20:45:00.000Z",
       "end": "2026-12-29T21:00:00.000Z",
-      "priceEurMWh": 70.1897,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 39.4582,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T21:00:00.000Z",
+      "end": "2026-12-29T21:15:00.000Z",
+      "priceEurMWh": 55.0279,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T21:15:00.000Z",
+      "end": "2026-12-29T21:30:00.000Z",
+      "priceEurMWh": 50.1275,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T21:30:00.000Z",
+      "end": "2026-12-29T21:45:00.000Z",
+      "priceEurMWh": 44.9163,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T21:45:00.000Z",
       "end": "2026-12-29T22:00:00.000Z",
-      "priceEurMWh": 63.7298,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 39.251,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T22:00:00.000Z",
+      "end": "2026-12-29T22:15:00.000Z",
+      "priceEurMWh": 51.7928,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T22:15:00.000Z",
+      "end": "2026-12-29T22:30:00.000Z",
+      "priceEurMWh": 42.7331,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T22:30:00.000Z",
+      "end": "2026-12-29T22:45:00.000Z",
+      "priceEurMWh": 40.6693,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2026-12-29T22:45:00.000Z",
       "end": "2026-12-29T23:00:00.000Z",
-      "priceEurMWh": 59.9089,
-      "type": "forecast",
-      "resolution": "PT60M",
-      "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "priceEurMWh": 36.2789,
+      "type": "official",
+      "resolution": "PT15M",
+      "source": "Nord Pool",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-29T23:00:00.000Z",
       "end": "2026-12-30T00:00:00.000Z",
-      "priceEurMWh": 61.0454,
+      "priceEurMWh": 56.5848,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T00:00:00.000Z",
       "end": "2026-12-30T01:00:00.000Z",
-      "priceEurMWh": 58.191,
+      "priceEurMWh": 46.4875,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T01:00:00.000Z",
       "end": "2026-12-30T02:00:00.000Z",
-      "priceEurMWh": 55.7118,
+      "priceEurMWh": 48.5312,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T02:00:00.000Z",
       "end": "2026-12-30T03:00:00.000Z",
-      "priceEurMWh": 55.2563,
+      "priceEurMWh": 53.3029,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T03:00:00.000Z",
       "end": "2026-12-30T04:00:00.000Z",
-      "priceEurMWh": 58.3518,
+      "priceEurMWh": 57.292,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T04:00:00.000Z",
       "end": "2026-12-30T05:00:00.000Z",
-      "priceEurMWh": 73.8579,
+      "priceEurMWh": 73.7365,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T05:00:00.000Z",
       "end": "2026-12-30T06:00:00.000Z",
-      "priceEurMWh": 91.5398,
+      "priceEurMWh": 95.2756,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T06:00:00.000Z",
       "end": "2026-12-30T07:00:00.000Z",
-      "priceEurMWh": 106.2595,
+      "priceEurMWh": 101.6733,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T07:00:00.000Z",
       "end": "2026-12-30T08:00:00.000Z",
-      "priceEurMWh": 101.8072,
+      "priceEurMWh": 107.8758,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T08:00:00.000Z",
       "end": "2026-12-30T09:00:00.000Z",
-      "priceEurMWh": 91.0759,
+      "priceEurMWh": 96.3151,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T09:00:00.000Z",
       "end": "2026-12-30T10:00:00.000Z",
-      "priceEurMWh": 76.2359,
+      "priceEurMWh": 89.2356,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T10:00:00.000Z",
       "end": "2026-12-30T11:00:00.000Z",
-      "priceEurMWh": 66.0149,
+      "priceEurMWh": 85.1368,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T11:00:00.000Z",
       "end": "2026-12-30T12:00:00.000Z",
-      "priceEurMWh": 68.4656,
+      "priceEurMWh": 93.6217,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T12:00:00.000Z",
       "end": "2026-12-30T13:00:00.000Z",
-      "priceEurMWh": 73.3305,
+      "priceEurMWh": 86.5385,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T13:00:00.000Z",
       "end": "2026-12-30T14:00:00.000Z",
-      "priceEurMWh": 95.921,
+      "priceEurMWh": 86.4026,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T14:00:00.000Z",
       "end": "2026-12-30T15:00:00.000Z",
-      "priceEurMWh": 85.6765,
+      "priceEurMWh": 91.8218,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T15:00:00.000Z",
       "end": "2026-12-30T16:00:00.000Z",
-      "priceEurMWh": 83.875,
+      "priceEurMWh": 92.4903,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T16:00:00.000Z",
       "end": "2026-12-30T17:00:00.000Z",
-      "priceEurMWh": 84.4061,
+      "priceEurMWh": 95.454,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T17:00:00.000Z",
       "end": "2026-12-30T18:00:00.000Z",
-      "priceEurMWh": 74.2324,
+      "priceEurMWh": 95.5021,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T18:00:00.000Z",
       "end": "2026-12-30T19:00:00.000Z",
-      "priceEurMWh": 66.0483,
+      "priceEurMWh": 88.4994,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T19:00:00.000Z",
       "end": "2026-12-30T20:00:00.000Z",
-      "priceEurMWh": 55.6743,
+      "priceEurMWh": 82.1039,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T20:00:00.000Z",
       "end": "2026-12-30T21:00:00.000Z",
-      "priceEurMWh": 60.1472,
+      "priceEurMWh": 78.9248,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T21:00:00.000Z",
       "end": "2026-12-30T22:00:00.000Z",
-      "priceEurMWh": 60.1549,
+      "priceEurMWh": 69.9719,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T22:00:00.000Z",
       "end": "2026-12-30T23:00:00.000Z",
-      "priceEurMWh": 65.9092,
+      "priceEurMWh": 62.5159,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-30T23:00:00.000Z",
       "end": "2026-12-31T00:00:00.000Z",
-      "priceEurMWh": 65.4555,
+      "priceEurMWh": 53.2275,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T00:00:00.000Z",
       "end": "2026-12-31T01:00:00.000Z",
-      "priceEurMWh": 42.0478,
+      "priceEurMWh": 35.9442,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T01:00:00.000Z",
       "end": "2026-12-31T02:00:00.000Z",
-      "priceEurMWh": 41.7921,
+      "priceEurMWh": 29.9923,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T02:00:00.000Z",
       "end": "2026-12-31T03:00:00.000Z",
-      "priceEurMWh": 43.0027,
+      "priceEurMWh": 30.4302,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T03:00:00.000Z",
       "end": "2026-12-31T04:00:00.000Z",
-      "priceEurMWh": 48.4264,
+      "priceEurMWh": 37.1686,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T04:00:00.000Z",
       "end": "2026-12-31T05:00:00.000Z",
-      "priceEurMWh": 59.4842,
+      "priceEurMWh": 43.0833,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T05:00:00.000Z",
       "end": "2026-12-31T06:00:00.000Z",
-      "priceEurMWh": 75.9807,
+      "priceEurMWh": 47.205,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T06:00:00.000Z",
       "end": "2026-12-31T07:00:00.000Z",
-      "priceEurMWh": 87.1739,
+      "priceEurMWh": 54.4588,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T07:00:00.000Z",
       "end": "2026-12-31T08:00:00.000Z",
-      "priceEurMWh": 90.7058,
+      "priceEurMWh": 51.3176,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T08:00:00.000Z",
       "end": "2026-12-31T09:00:00.000Z",
-      "priceEurMWh": 86.8111,
+      "priceEurMWh": 51.9879,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T09:00:00.000Z",
       "end": "2026-12-31T10:00:00.000Z",
-      "priceEurMWh": 84.3183,
+      "priceEurMWh": 47.834,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T10:00:00.000Z",
       "end": "2026-12-31T11:00:00.000Z",
-      "priceEurMWh": 80.7225,
+      "priceEurMWh": 53.4818,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T11:00:00.000Z",
       "end": "2026-12-31T12:00:00.000Z",
-      "priceEurMWh": 81.8339,
+      "priceEurMWh": 59.7915,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T12:00:00.000Z",
       "end": "2026-12-31T13:00:00.000Z",
-      "priceEurMWh": 92.601,
+      "priceEurMWh": 59.4125,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T13:00:00.000Z",
       "end": "2026-12-31T14:00:00.000Z",
-      "priceEurMWh": 85.4941,
+      "priceEurMWh": 57.3726,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T14:00:00.000Z",
       "end": "2026-12-31T15:00:00.000Z",
-      "priceEurMWh": 90.6729,
+      "priceEurMWh": 55.6175,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T15:00:00.000Z",
       "end": "2026-12-31T16:00:00.000Z",
-      "priceEurMWh": 98.7558,
+      "priceEurMWh": 54.5716,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T16:00:00.000Z",
       "end": "2026-12-31T17:00:00.000Z",
-      "priceEurMWh": 106.3726,
+      "priceEurMWh": 58.9811,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T17:00:00.000Z",
       "end": "2026-12-31T18:00:00.000Z",
-      "priceEurMWh": 96.2638,
+      "priceEurMWh": 66.3861,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T18:00:00.000Z",
       "end": "2026-12-31T19:00:00.000Z",
-      "priceEurMWh": 83.0162,
+      "priceEurMWh": 63.2593,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T19:00:00.000Z",
       "end": "2026-12-31T20:00:00.000Z",
-      "priceEurMWh": 81.0411,
+      "priceEurMWh": 60.5384,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T20:00:00.000Z",
       "end": "2026-12-31T21:00:00.000Z",
-      "priceEurMWh": 82.0516,
+      "priceEurMWh": 65.7764,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T21:00:00.000Z",
       "end": "2026-12-31T22:00:00.000Z",
-      "priceEurMWh": 73.0651,
+      "priceEurMWh": 62.6727,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T22:00:00.000Z",
       "end": "2026-12-31T23:00:00.000Z",
-      "priceEurMWh": 61.8833,
+      "priceEurMWh": 49.8284,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2026-12-31T23:00:00.000Z",
       "end": "2027-01-01T00:00:00.000Z",
-      "priceEurMWh": 61.4767,
+      "priceEurMWh": 47.4463,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T00:00:00.000Z",
       "end": "2027-01-01T01:00:00.000Z",
-      "priceEurMWh": 37.2446,
+      "priceEurMWh": 33.9657,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T01:00:00.000Z",
       "end": "2027-01-01T02:00:00.000Z",
-      "priceEurMWh": 41.1504,
+      "priceEurMWh": 33.7236,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T02:00:00.000Z",
       "end": "2027-01-01T03:00:00.000Z",
-      "priceEurMWh": 41.2486,
+      "priceEurMWh": 33.8213,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T03:00:00.000Z",
       "end": "2027-01-01T04:00:00.000Z",
-      "priceEurMWh": 44.7325,
+      "priceEurMWh": 38.7627,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T04:00:00.000Z",
       "end": "2027-01-01T05:00:00.000Z",
-      "priceEurMWh": 53.5316,
+      "priceEurMWh": 48.5032,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T05:00:00.000Z",
       "end": "2027-01-01T06:00:00.000Z",
-      "priceEurMWh": 65.3299,
+      "priceEurMWh": 56.1898,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T06:00:00.000Z",
       "end": "2027-01-01T07:00:00.000Z",
-      "priceEurMWh": 79.4862,
+      "priceEurMWh": 66.8734,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T07:00:00.000Z",
       "end": "2027-01-01T08:00:00.000Z",
-      "priceEurMWh": 93.7827,
+      "priceEurMWh": 74.7379,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T08:00:00.000Z",
       "end": "2027-01-01T09:00:00.000Z",
-      "priceEurMWh": 91.8377,
+      "priceEurMWh": 76.7328,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T09:00:00.000Z",
       "end": "2027-01-01T10:00:00.000Z",
-      "priceEurMWh": 99.9256,
+      "priceEurMWh": 79.903,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T10:00:00.000Z",
       "end": "2027-01-01T11:00:00.000Z",
-      "priceEurMWh": 97.3022,
+      "priceEurMWh": 78.743,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T11:00:00.000Z",
       "end": "2027-01-01T12:00:00.000Z",
-      "priceEurMWh": 84.6468,
+      "priceEurMWh": 74.2816,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T12:00:00.000Z",
       "end": "2027-01-01T13:00:00.000Z",
-      "priceEurMWh": 84.7625,
+      "priceEurMWh": 74.805,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T13:00:00.000Z",
       "end": "2027-01-01T14:00:00.000Z",
-      "priceEurMWh": 85.39,
+      "priceEurMWh": 76.7252,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T14:00:00.000Z",
       "end": "2027-01-01T15:00:00.000Z",
-      "priceEurMWh": 91.8217,
+      "priceEurMWh": 77.6109,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T15:00:00.000Z",
       "end": "2027-01-01T16:00:00.000Z",
-      "priceEurMWh": 95.5925,
+      "priceEurMWh": 79.2326,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T16:00:00.000Z",
       "end": "2027-01-01T17:00:00.000Z",
-      "priceEurMWh": 96.8884,
+      "priceEurMWh": 83.9396,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T17:00:00.000Z",
       "end": "2027-01-01T18:00:00.000Z",
-      "priceEurMWh": 96.6489,
+      "priceEurMWh": 80.7539,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T18:00:00.000Z",
       "end": "2027-01-01T19:00:00.000Z",
-      "priceEurMWh": 84.31,
+      "priceEurMWh": 73.4905,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T19:00:00.000Z",
       "end": "2027-01-01T20:00:00.000Z",
-      "priceEurMWh": 72.0608,
+      "priceEurMWh": 61.4479,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T20:00:00.000Z",
       "end": "2027-01-01T21:00:00.000Z",
-      "priceEurMWh": 65.7715,
+      "priceEurMWh": 54.5677,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T21:00:00.000Z",
       "end": "2027-01-01T22:00:00.000Z",
-      "priceEurMWh": 60.2029,
+      "priceEurMWh": 48.4058,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T22:00:00.000Z",
       "end": "2027-01-01T23:00:00.000Z",
-      "priceEurMWh": 66.8076,
+      "priceEurMWh": 60.0923,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-01T23:00:00.000Z",
       "end": "2027-01-02T00:00:00.000Z",
-      "priceEurMWh": 64.634,
+      "priceEurMWh": 57.039,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T00:00:00.000Z",
       "end": "2027-01-02T01:00:00.000Z",
-      "priceEurMWh": 55.1519,
+      "priceEurMWh": 49.5478,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T01:00:00.000Z",
       "end": "2027-01-02T02:00:00.000Z",
-      "priceEurMWh": 51.9199,
+      "priceEurMWh": 48.9319,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T02:00:00.000Z",
       "end": "2027-01-02T03:00:00.000Z",
-      "priceEurMWh": 51.1721,
+      "priceEurMWh": 50.5798,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T03:00:00.000Z",
       "end": "2027-01-02T04:00:00.000Z",
-      "priceEurMWh": 48.3348,
+      "priceEurMWh": 57.9194,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T04:00:00.000Z",
       "end": "2027-01-02T05:00:00.000Z",
-      "priceEurMWh": 56.097,
+      "priceEurMWh": 60.5985,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T05:00:00.000Z",
       "end": "2027-01-02T06:00:00.000Z",
-      "priceEurMWh": 56.3125,
+      "priceEurMWh": 64.5539,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T06:00:00.000Z",
       "end": "2027-01-02T07:00:00.000Z",
-      "priceEurMWh": 70.0292,
+      "priceEurMWh": 75.5536,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T07:00:00.000Z",
       "end": "2027-01-02T08:00:00.000Z",
-      "priceEurMWh": 74.149,
+      "priceEurMWh": 82.1499,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T08:00:00.000Z",
       "end": "2027-01-02T09:00:00.000Z",
-      "priceEurMWh": 76.9867,
+      "priceEurMWh": 82.8432,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T09:00:00.000Z",
       "end": "2027-01-02T10:00:00.000Z",
-      "priceEurMWh": 79.8371,
+      "priceEurMWh": 75.2051,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T10:00:00.000Z",
       "end": "2027-01-02T11:00:00.000Z",
-      "priceEurMWh": 70.2477,
+      "priceEurMWh": 75.8423,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T11:00:00.000Z",
       "end": "2027-01-02T12:00:00.000Z",
-      "priceEurMWh": 63.3725,
+      "priceEurMWh": 63.6306,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T12:00:00.000Z",
       "end": "2027-01-02T13:00:00.000Z",
-      "priceEurMWh": 65.524,
+      "priceEurMWh": 64.3778,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T13:00:00.000Z",
       "end": "2027-01-02T14:00:00.000Z",
-      "priceEurMWh": 70.1701,
+      "priceEurMWh": 66.2674,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T14:00:00.000Z",
       "end": "2027-01-02T15:00:00.000Z",
-      "priceEurMWh": 76.4834,
+      "priceEurMWh": 73.8828,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T15:00:00.000Z",
       "end": "2027-01-02T16:00:00.000Z",
-      "priceEurMWh": 75.8056,
+      "priceEurMWh": 77.6636,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T16:00:00.000Z",
       "end": "2027-01-02T17:00:00.000Z",
-      "priceEurMWh": 70.8443,
+      "priceEurMWh": 77.2764,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T17:00:00.000Z",
       "end": "2027-01-02T18:00:00.000Z",
-      "priceEurMWh": 70.0389,
+      "priceEurMWh": 75.926,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T18:00:00.000Z",
       "end": "2027-01-02T19:00:00.000Z",
-      "priceEurMWh": 62.8827,
+      "priceEurMWh": 63.5966,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T19:00:00.000Z",
       "end": "2027-01-02T20:00:00.000Z",
-      "priceEurMWh": 62.1156,
+      "priceEurMWh": 61.9059,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T20:00:00.000Z",
       "end": "2027-01-02T21:00:00.000Z",
-      "priceEurMWh": 58.939,
+      "priceEurMWh": 64.4911,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T21:00:00.000Z",
       "end": "2027-01-02T22:00:00.000Z",
-      "priceEurMWh": 56.3552,
+      "priceEurMWh": 63.5402,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T22:00:00.000Z",
       "end": "2027-01-02T23:00:00.000Z",
-      "priceEurMWh": 58.9589,
+      "priceEurMWh": 56.2263,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-02T23:00:00.000Z",
       "end": "2027-01-03T00:00:00.000Z",
-      "priceEurMWh": 58.426,
+      "priceEurMWh": 52.5692,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T00:00:00.000Z",
       "end": "2027-01-03T01:00:00.000Z",
-      "priceEurMWh": 59.3063,
+      "priceEurMWh": 55.5462,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T01:00:00.000Z",
       "end": "2027-01-03T02:00:00.000Z",
-      "priceEurMWh": 57.3956,
+      "priceEurMWh": 54.531,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T02:00:00.000Z",
       "end": "2027-01-03T03:00:00.000Z",
-      "priceEurMWh": 58.6299,
+      "priceEurMWh": 56.7146,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T03:00:00.000Z",
       "end": "2027-01-03T04:00:00.000Z",
-      "priceEurMWh": 63.3588,
+      "priceEurMWh": 63.7675,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T04:00:00.000Z",
       "end": "2027-01-03T05:00:00.000Z",
-      "priceEurMWh": 63.2282,
+      "priceEurMWh": 64.2592,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T05:00:00.000Z",
       "end": "2027-01-03T06:00:00.000Z",
-      "priceEurMWh": 69.9721,
+      "priceEurMWh": 74.3157,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T06:00:00.000Z",
       "end": "2027-01-03T07:00:00.000Z",
-      "priceEurMWh": 75.3088,
+      "priceEurMWh": 82.3817,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T07:00:00.000Z",
       "end": "2027-01-03T08:00:00.000Z",
-      "priceEurMWh": 88.5468,
+      "priceEurMWh": 92.836,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T08:00:00.000Z",
       "end": "2027-01-03T09:00:00.000Z",
-      "priceEurMWh": 119.2829,
+      "priceEurMWh": 95.3577,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T09:00:00.000Z",
       "end": "2027-01-03T10:00:00.000Z",
-      "priceEurMWh": 114.741,
+      "priceEurMWh": 93.2989,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T10:00:00.000Z",
       "end": "2027-01-03T11:00:00.000Z",
-      "priceEurMWh": 83.8184,
+      "priceEurMWh": 85.5566,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T11:00:00.000Z",
       "end": "2027-01-03T12:00:00.000Z",
-      "priceEurMWh": 78.9055,
+      "priceEurMWh": 74.0921,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T12:00:00.000Z",
       "end": "2027-01-03T13:00:00.000Z",
-      "priceEurMWh": 77.6029,
+      "priceEurMWh": 71.2505,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T13:00:00.000Z",
       "end": "2027-01-03T14:00:00.000Z",
-      "priceEurMWh": 78.9732,
+      "priceEurMWh": 78.9208,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T14:00:00.000Z",
       "end": "2027-01-03T15:00:00.000Z",
-      "priceEurMWh": 95.1518,
+      "priceEurMWh": 92.2717,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T15:00:00.000Z",
       "end": "2027-01-03T16:00:00.000Z",
-      "priceEurMWh": 104.3708,
+      "priceEurMWh": 100.1909,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T16:00:00.000Z",
       "end": "2027-01-03T17:00:00.000Z",
-      "priceEurMWh": 103.9792,
+      "priceEurMWh": 101.4741,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T17:00:00.000Z",
       "end": "2027-01-03T18:00:00.000Z",
-      "priceEurMWh": 96.306,
+      "priceEurMWh": 93.9434,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T18:00:00.000Z",
       "end": "2027-01-03T19:00:00.000Z",
-      "priceEurMWh": 73.273,
+      "priceEurMWh": 81.7409,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T19:00:00.000Z",
       "end": "2027-01-03T20:00:00.000Z",
-      "priceEurMWh": 69.1765,
+      "priceEurMWh": 78.7653,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T20:00:00.000Z",
       "end": "2027-01-03T21:00:00.000Z",
-      "priceEurMWh": 64.0152,
+      "priceEurMWh": 77.7233,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T21:00:00.000Z",
       "end": "2027-01-03T22:00:00.000Z",
-      "priceEurMWh": 60.0453,
+      "priceEurMWh": 72.4277,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T22:00:00.000Z",
       "end": "2027-01-03T23:00:00.000Z",
-      "priceEurMWh": 52.083,
+      "priceEurMWh": 65.591,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     },
     {
       "start": "2027-01-03T23:00:00.000Z",
       "end": "2027-01-04T00:00:00.000Z",
-      "priceEurMWh": 48.996,
+      "priceEurMWh": 60.8616,
       "type": "forecast",
       "resolution": "PT60M",
       "source": "nordpool-predict-fi",
-      "updatedAt": "2026-12-27T17:08:33.906Z"
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T00:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z",
+      "priceEurMWh": 71.8401,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T01:00:00.000Z",
+      "end": "2027-01-04T02:00:00.000Z",
+      "priceEurMWh": 69.2288,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T02:00:00.000Z",
+      "end": "2027-01-04T03:00:00.000Z",
+      "priceEurMWh": 72.8204,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T03:00:00.000Z",
+      "end": "2027-01-04T04:00:00.000Z",
+      "priceEurMWh": 78.2339,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T04:00:00.000Z",
+      "end": "2027-01-04T05:00:00.000Z",
+      "priceEurMWh": 93.8668,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T05:00:00.000Z",
+      "end": "2027-01-04T06:00:00.000Z",
+      "priceEurMWh": 110.639,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T06:00:00.000Z",
+      "end": "2027-01-04T07:00:00.000Z",
+      "priceEurMWh": 127.8066,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T07:00:00.000Z",
+      "end": "2027-01-04T08:00:00.000Z",
+      "priceEurMWh": 135.3525,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T08:00:00.000Z",
+      "end": "2027-01-04T09:00:00.000Z",
+      "priceEurMWh": 140.6847,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T09:00:00.000Z",
+      "end": "2027-01-04T10:00:00.000Z",
+      "priceEurMWh": 136.6639,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T10:00:00.000Z",
+      "end": "2027-01-04T11:00:00.000Z",
+      "priceEurMWh": 132.9995,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T11:00:00.000Z",
+      "end": "2027-01-04T12:00:00.000Z",
+      "priceEurMWh": 125.913,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T12:00:00.000Z",
+      "end": "2027-01-04T13:00:00.000Z",
+      "priceEurMWh": 118.5307,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T13:00:00.000Z",
+      "end": "2027-01-04T14:00:00.000Z",
+      "priceEurMWh": 118.9066,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T14:00:00.000Z",
+      "end": "2027-01-04T15:00:00.000Z",
+      "priceEurMWh": 127.7457,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T15:00:00.000Z",
+      "end": "2027-01-04T16:00:00.000Z",
+      "priceEurMWh": 132.9742,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T16:00:00.000Z",
+      "end": "2027-01-04T17:00:00.000Z",
+      "priceEurMWh": 131.557,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T17:00:00.000Z",
+      "end": "2027-01-04T18:00:00.000Z",
+      "priceEurMWh": 118.0547,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T18:00:00.000Z",
+      "end": "2027-01-04T19:00:00.000Z",
+      "priceEurMWh": 101.5442,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T19:00:00.000Z",
+      "end": "2027-01-04T20:00:00.000Z",
+      "priceEurMWh": 80.3258,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T20:00:00.000Z",
+      "end": "2027-01-04T21:00:00.000Z",
+      "priceEurMWh": 75.9125,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T21:00:00.000Z",
+      "end": "2027-01-04T22:00:00.000Z",
+      "priceEurMWh": 57.2165,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T22:00:00.000Z",
+      "end": "2027-01-04T23:00:00.000Z",
+      "priceEurMWh": 44.9474,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
+    },
+    {
+      "start": "2027-01-04T23:00:00.000Z",
+      "end": "2027-01-05T00:00:00.000Z",
+      "priceEurMWh": 41.9343,
+      "type": "forecast",
+      "resolution": "PT60M",
+      "source": "nordpool-predict-fi",
+      "updatedAt": "2026-12-28T12:34:25.945Z"
     }
   ]
 }
